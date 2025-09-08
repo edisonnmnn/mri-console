@@ -16,6 +16,7 @@ def get_ip_address():
 
 ## IP address: RP address or 'localhost' if emulating a local server.
 ## Uncomment one of the lines below.
+## Hardcoding ip address
 ip_address = get_ip_address()
 
 ## Port: always 11111 for now
