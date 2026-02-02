@@ -1,4 +1,5 @@
 # Mac UI Installation Guide 
+Created by: https://github.com/edisonnmnn
 
 This is a detailed guide for installing the [MRI4ALL Console](https://github.com/mri4all/console/wiki) Devlopment Environment for personal M1 and M2 Macs. 
 
