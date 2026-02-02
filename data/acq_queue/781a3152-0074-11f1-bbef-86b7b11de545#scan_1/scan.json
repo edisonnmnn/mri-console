@@ -1,0 +1,76 @@
+{
+    "id": "6ded17d6-0078-11f1-bbef-86b7b11de545",
+    "sequence": "rf_se",
+    "protocol_name": "RF Spin-Echo",
+    "scan_number": 1,
+    "system": {
+        "name": "dev-system1",
+        "model": "Zeugmatron Z1",
+        "serial_number": "000001",
+        "software_version": "0.0.1-alpha.1"
+    },
+    "patient": {
+        "first_name": "8784",
+        "last_name": "Phantom",
+        "mrn": "7343759e",
+        "birth_date": "20231016",
+        "gender": "O",
+        "weight_kg": 20,
+        "height_cm": 100,
+        "age": 2
+    },
+    "exam": {
+        "id": "781a3152-0074-11f1-bbef-86b7b11de545",
+        "registration_time": "2026-02-02T12:19:25.638745",
+        "scan_counter": 1,
+        "dicom_study_uid": "1.2.826.0.1.3680043.8.498.22550599689752003353796534798957385290",
+        "patient_position": "HFS",
+        "acc": "73437d32"
+    },
+    "parameters": {
+        "TE": 20,
+        "TR": 250,
+        "NSA": 1,
+        "ADC_samples": 4096,
+        "ADC_duration": 6400,
+        "debug_plot": true
+    },
+    "adjustment": {
+        "exam_id": "",
+        "shim": {
+            "shim_x": 0.0,
+            "shim_y": 0.0,
+            "shim_z": 0.0
+        },
+        "rf": {
+            "larmor_frequency": 0.0,
+            "rf_max_amplitude": 0.0,
+            "rf_pi2_fraction": 0.0
+        },
+        "gradients": {
+            "gx_max": 0.0,
+            "gy_max": 0.0,
+            "gz_max": 0.0
+        }
+    },
+    "processing": {
+        "trajectory": "cartesian",
+        "recon_mode": "",
+        "denoising_strength": 0,
+        "dim": null,
+        "dim_size": null,
+        "oversampling_read": null
+    },
+    "other": {},
+    "results": [],
+    "journal": {
+        "created_at": "2026-02-02T12:47:46.600075",
+        "prepared_at": "2026-02-02T12:47:52.751650",
+        "acquisition_start": "",
+        "acquisition_end": "",
+        "reconstruction_start": "",
+        "reconstruction_end": "",
+        "failed_at": "",
+        "fail_stage": "none"
+    }
+}

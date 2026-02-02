@@ -1,0 +1,76 @@
+{
+    "id": "950535ba-60ff-11f0-a988-86b7b11de545",
+    "sequence": "rf_se",
+    "protocol_name": "RF Spin-Echo",
+    "scan_number": 1,
+    "system": {
+        "name": "dev-system1",
+        "model": "Zeugmatron Z1",
+        "serial_number": "000001",
+        "software_version": "0.0.1-alpha.1"
+    },
+    "patient": {
+        "first_name": "20",
+        "last_name": "Phantom",
+        "mrn": "9278f5a2",
+        "birth_date": "20231016",
+        "gender": "O",
+        "weight_kg": 20,
+        "height_cm": 100,
+        "age": 1
+    },
+    "exam": {
+        "id": "92f8f66c-60ff-11f0-a988-86b7b11de545",
+        "registration_time": "2025-07-14T15:12:04.721176",
+        "scan_counter": 1,
+        "dicom_study_uid": "1.2.826.0.1.3680043.8.498.72255521147240785723416817522388350427",
+        "patient_position": "HFS",
+        "acc": "9279345e"
+    },
+    "parameters": {
+        "TE": 20,
+        "TR": 250,
+        "NSA": 1,
+        "ADC_samples": 4096,
+        "ADC_duration": 6400,
+        "debug_plot": true
+    },
+    "adjustment": {
+        "exam_id": "",
+        "shim": {
+            "shim_x": 0.0,
+            "shim_y": 0.0,
+            "shim_z": 0.0
+        },
+        "rf": {
+            "larmor_frequency": 0.0,
+            "rf_max_amplitude": 0.0,
+            "rf_pi2_fraction": 0.0
+        },
+        "gradients": {
+            "gx_max": 0.0,
+            "gy_max": 0.0,
+            "gz_max": 0.0
+        }
+    },
+    "processing": {
+        "trajectory": "cartesian",
+        "recon_mode": "bypass",
+        "denoising_strength": 0,
+        "dim": null,
+        "dim_size": null,
+        "oversampling_read": null
+    },
+    "other": {},
+    "results": [],
+    "journal": {
+        "created_at": "2025-07-14T15:12:08.160766",
+        "prepared_at": "2025-07-14T15:12:11.244829",
+        "acquisition_start": "2025-07-14T15:12:11.484179",
+        "acquisition_end": "",
+        "reconstruction_start": "",
+        "reconstruction_end": "",
+        "failed_at": "2025-07-14T15:12:11.822199",
+        "fail_stage": "acquisition"
+    }
+}

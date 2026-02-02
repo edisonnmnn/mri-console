@@ -1,0 +1,69 @@
+{
+    "id": "410c8532-8bb9-11f0-ae6e-86b7b11de545",
+    "sequence": "prescan_frequency",
+    "protocol_name": "Prescan Frequency  [untested]",
+    "scan_number": 1,
+    "system": {
+        "name": "dev-system1",
+        "model": "Zeugmatron Z1",
+        "serial_number": "000001",
+        "software_version": "0.0.1-alpha.1"
+    },
+    "patient": {
+        "first_name": "8172",
+        "last_name": "Phantom",
+        "mrn": "3f96782a",
+        "birth_date": "20231016",
+        "gender": "O",
+        "weight_kg": 20,
+        "height_cm": 100,
+        "age": 1
+    },
+    "exam": {
+        "id": "401b2a48-8bb9-11f0-ae6e-86b7b11de545",
+        "registration_time": "2025-09-07T00:07:00.922108",
+        "scan_counter": 1,
+        "dicom_study_uid": "1.2.826.0.1.3680043.8.498.1509397376830798442612622325233293472",
+        "patient_position": "HFS",
+        "acc": "3f9684be"
+    },
+    "parameters": {},
+    "adjustment": {
+        "exam_id": "",
+        "shim": {
+            "shim_x": 0.0,
+            "shim_y": 0.0,
+            "shim_z": 0.0
+        },
+        "rf": {
+            "larmor_frequency": 0.0,
+            "rf_max_amplitude": 0.0,
+            "rf_pi2_fraction": 0.0
+        },
+        "gradients": {
+            "gx_max": 0.0,
+            "gy_max": 0.0,
+            "gz_max": 0.0
+        }
+    },
+    "processing": {
+        "trajectory": "cartesian",
+        "recon_mode": "",
+        "denoising_strength": 0,
+        "dim": null,
+        "dim_size": null,
+        "oversampling_read": null
+    },
+    "other": {},
+    "results": [],
+    "journal": {
+        "created_at": "2025-09-07T00:07:02.504974",
+        "prepared_at": "2025-09-07T00:07:05.011963",
+        "acquisition_start": "2025-09-07T00:07:05.268405",
+        "acquisition_end": "",
+        "reconstruction_start": "",
+        "reconstruction_end": "",
+        "failed_at": "2025-09-07T00:07:05.657211",
+        "fail_stage": "acquisition"
+    }
+}

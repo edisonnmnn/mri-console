@@ -1,5 +1,5 @@
 {
-    "scanner_ip": "10.42.0.251",
+    "scanner_ip": "192.168.1.250",
     "debug_mode": "False",
     "hardware_simulation": "False",
     "dicom_targets": [
@@ -7,7 +7,7 @@
             "target_type": "dicom",
             "name": "Default",
             "ip": "127.0.0.1",
-            "port": 11112,
+            "port": 11111,
             "aet_target": "target",
             "aet_source": "mri4all"
         }

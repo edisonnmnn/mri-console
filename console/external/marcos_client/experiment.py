@@ -83,7 +83,7 @@ class Experiment:
         # create socket early so that destructor works
         self._close_socket = True
         if prev_socket is None:
-            print(socket.AF_INET, socket.SOCK_STREAM, "888888888888888h88")
+            print(socket.AF_INET, socket.SOCK_STREAM, "b888888i added this here b98988929")
             try:
                 self._s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
                 self._s.connect( (ip_address, port) )

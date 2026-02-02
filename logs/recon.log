@@ -19,3 +19,566 @@
 2025-07-03 17:41:42,179 | recon | INF |  | Preparing for reconstruction...
 2025-07-03 17:41:42,179 | recon | INF |  | Checking for existence of data folders...
 2025-07-03 17:41:42,179 | recon | INF |  | All folders exist
+2025-07-14 12:55:49,431 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 12:55:49,432 | recon | INF |  | Reconstruction service started
+2025-07-14 12:55:49,432 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 12:55:49,432 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 12:55:49,432 | recon | INF |  | All folders exist
+2025-07-14 12:56:50,306 | recon | INF |  | Shutdown requested
+2025-07-14 12:56:50,390 | recon | INF |  | Reconstruction service terminated
+2025-07-14 12:56:50,392 | recon | INF |  | -------------
+2025-07-14 12:56:50,393 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-07-14 12:57:42,960 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 12:57:42,960 | recon | INF |  | Reconstruction service started
+2025-07-14 12:57:42,960 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 12:57:42,960 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 12:57:42,960 | recon | INF |  | All folders exist
+2025-07-14 12:57:46,739 | recon | INF |  | Shutdown requested
+2025-07-14 12:57:46,819 | recon | INF |  | Reconstruction service terminated
+2025-07-14 12:57:46,819 | recon | INF |  | -------------
+2025-07-14 12:57:52,343 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 12:57:52,343 | recon | INF |  | Reconstruction service started
+2025-07-14 12:57:52,343 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 12:57:52,343 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 12:57:52,343 | recon | INF |  | All folders exist
+2025-07-14 13:03:39,802 | recon | INF |  | Shutdown requested
+2025-07-14 13:03:39,859 | recon | INF |  | Reconstruction service terminated
+2025-07-14 13:03:39,859 | recon | INF |  | -------------
+2025-07-14 13:03:44,928 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 13:03:44,928 | recon | INF |  | Reconstruction service started
+2025-07-14 13:03:44,928 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 13:03:44,928 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 13:03:44,928 | recon | INF |  | All folders exist
+2025-07-14 13:10:43,185 | recon | INF |  | Shutdown requested
+2025-07-14 13:10:43,203 | recon | INF |  | Reconstruction service terminated
+2025-07-14 13:10:43,204 | recon | INF |  | -------------
+2025-07-14 13:10:43,205 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-07-14 13:13:15,793 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 13:13:15,793 | recon | INF |  | Reconstruction service started
+2025-07-14 13:13:15,793 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 13:13:15,793 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 13:13:15,793 | recon | INF |  | All folders exist
+2025-07-14 13:14:30,006 | recon | INF |  | Shutdown requested
+2025-07-14 13:14:30,072 | recon | INF |  | Reconstruction service terminated
+2025-07-14 13:14:30,072 | recon | INF |  | -------------
+2025-07-14 13:14:30,073 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-07-14 13:15:04,561 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 13:15:04,562 | recon | INF |  | Reconstruction service started
+2025-07-14 13:15:04,562 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 13:15:04,562 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 13:15:04,562 | recon | INF |  | All folders exist
+2025-07-14 15:09:51,747 | recon | INF |  | Shutdown requested
+2025-07-14 15:09:51,810 | recon | INF |  | Reconstruction service terminated
+2025-07-14 15:09:51,810 | recon | INF |  | -------------
+2025-07-14 15:09:51,814 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-07-14 15:12:01,042 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-07-14 15:12:01,042 | recon | INF |  | Reconstruction service started
+2025-07-14 15:12:01,043 | recon | INF |  | Preparing for reconstruction...
+2025-07-14 15:12:01,043 | recon | INF |  | Checking for existence of data folders...
+2025-07-14 15:12:01,043 | recon | INF |  | All folders exist
+2025-07-14 15:28:51,597 | recon | INF |  | Shutdown requested
+2025-07-14 15:28:51,656 | recon | INF |  | Reconstruction service terminated
+2025-07-14 15:28:51,656 | recon | INF |  | -------------
+2025-09-01 16:02:45,651 | recon | WRN |  | 
+2025-09-01 16:02:45,651 | recon | WRN |  | Traceback (most recent call last):
+
+2025-09-01 16:02:45,652 | recon | WRN |  | 
+2025-09-01 16:02:45,652 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/console/run_recon.py", line 1, in <module>
+
+2025-09-01 16:02:45,653 | recon | WRN |  | 
+2025-09-01 16:02:45,653 | recon | WRN |  |     
+2025-09-01 16:02:45,653 | recon | WRN |  | import services.recon.main
+2025-09-01 16:02:45,653 | recon | WRN |  | 
+2025-09-01 16:02:45,653 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/console/services/recon/main.py", line 20, in <module>
+
+2025-09-01 16:02:45,654 | recon | WRN |  | 
+2025-09-01 16:02:45,654 | recon | WRN |  |     
+2025-09-01 16:02:45,654 | recon | WRN |  | from common.ipc import Communicator
+2025-09-01 16:02:45,654 | recon | WRN |  | 
+2025-09-01 16:02:45,655 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/console/common/ipc/__init__.py", line 1, in <module>
+
+2025-09-01 16:02:45,655 | recon | WRN |  | 
+2025-09-01 16:02:45,655 | recon | WRN |  |     
+2025-09-01 16:02:45,655 | recon | WRN |  | from .ipc import Communicator
+2025-09-01 16:02:45,655 | recon | WRN |  | 
+2025-09-01 16:02:45,655 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/console/common/ipc/ipc.py", line 22, in <module>
+
+2025-09-01 16:02:45,656 | recon | WRN |  | 
+2025-09-01 16:02:45,656 | recon | WRN |  |     
+2025-09-01 16:02:45,656 | recon | WRN |  | from common.ipc.messages import *
+2025-09-01 16:02:45,656 | recon | WRN |  | 
+2025-09-01 16:02:45,656 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/console/common/ipc/messages.py", line 11, in <module>
+
+2025-09-01 16:02:45,656 | recon | WRN |  | 
+2025-09-01 16:02:45,656 | recon | WRN |  |     
+2025-09-01 16:02:45,656 | recon | WRN |  | from common.types import IntensityMapResult, TimeSeriesResult
+2025-09-01 16:02:45,656 | recon | WRN |  | 
+2025-09-01 16:02:45,657 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/console/common/types.py", line 4, in <module>
+
+2025-09-01 16:02:45,657 | recon | WRN |  | 
+2025-09-01 16:02:45,657 | recon | WRN |  |     
+2025-09-01 16:02:45,657 | recon | WRN |  | import matplotlib.pyplot as plt
+2025-09-01 16:02:45,657 | recon | WRN |  | 
+2025-09-01 16:02:45,657 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/pyplot.py", line 70, in <module>
+
+2025-09-01 16:02:45,658 | recon | WRN |  | 
+2025-09-01 16:02:45,658 | recon | WRN |  |     
+2025-09-01 16:02:45,658 | recon | WRN |  | from matplotlib.figure import Figure, FigureBase, figaspect
+2025-09-01 16:02:45,658 | recon | WRN |  | 
+2025-09-01 16:02:45,658 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/figure.py", line 40, in <module>
+
+2025-09-01 16:02:45,658 | recon | WRN |  | 
+2025-09-01 16:02:45,658 | recon | WRN |  |     
+2025-09-01 16:02:45,659 | recon | WRN |  | from matplotlib import _blocking_input, backend_bases, _docstring, projections
+2025-09-01 16:02:45,659 | recon | WRN |  | 
+2025-09-01 16:02:45,659 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/projections/__init__.py", line 55, in <module>
+
+2025-09-01 16:02:45,659 | recon | WRN |  | 
+2025-09-01 16:02:45,659 | recon | WRN |  |     
+2025-09-01 16:02:45,659 | recon | WRN |  | from .. import axes, _docstring
+2025-09-01 16:02:45,660 | recon | WRN |  | 
+2025-09-01 16:02:45,660 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/axes/__init__.py", line 1, in <module>
+
+2025-09-01 16:02:45,660 | recon | WRN |  | 
+2025-09-01 16:02:45,660 | recon | WRN |  |     
+2025-09-01 16:02:45,661 | recon | WRN |  | from . import _base
+2025-09-01 16:02:45,661 | recon | WRN |  | 
+2025-09-01 16:02:45,661 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/axes/_base.py", line 27, in <module>
+
+2025-09-01 16:02:45,661 | recon | WRN |  | 
+2025-09-01 16:02:45,661 | recon | WRN |  |     
+2025-09-01 16:02:45,662 | recon | WRN |  | import matplotlib.table as mtable
+2025-09-01 16:02:45,662 | recon | WRN |  | 
+2025-09-01 16:02:45,662 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/table.py", line 239, in <module>
+
+2025-09-01 16:02:45,663 | recon | WRN |  | 
+2025-09-01 16:02:45,663 | recon | WRN |  |     
+2025-09-01 16:02:45,663 | recon | WRN |  | class Table(Artist):
+2025-09-01 16:02:45,663 | recon | WRN |  | 
+2025-09-01 16:02:45,663 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/artist.py", line 149, in __init_subclass__
+
+2025-09-01 16:02:45,664 | recon | WRN |  | 
+2025-09-01 16:02:45,664 | recon | WRN |  |     
+2025-09-01 16:02:45,664 | recon | WRN |  | cls._update_set_signature_and_docstring()
+2025-09-01 16:02:45,664 | recon | WRN |  | 
+2025-09-01 16:02:45,664 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/artist.py", line 177, in _update_set_signature_and_docstring
+
+2025-09-01 16:02:45,664 | recon | WRN |  | 
+2025-09-01 16:02:45,665 | recon | WRN |  |     
+2025-09-01 16:02:45,665 | recon | WRN |  | + kwdoc(cls))
+2025-09-01 16:02:45,665 | recon | WRN |  | 
+2025-09-01 16:02:45,665 | recon | WRN |  |  
+2025-09-01 16:02:45,665 | recon | WRN |  |  
+2025-09-01 16:02:45,665 | recon | WRN |  |  
+2025-09-01 16:02:45,665 | recon | WRN |  |  
+2025-09-01 16:02:45,665 | recon | WRN |  |  
+2025-09-01 16:02:45,665 | recon | WRN |  |  
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | ^
+2025-09-01 16:02:45,665 | recon | WRN |  | 
+2025-09-01 16:02:45,665 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/artist.py", line 1851, in kwdoc
+
+2025-09-01 16:02:45,666 | recon | WRN |  | 
+2025-09-01 16:02:45,666 | recon | WRN |  |     
+2025-09-01 16:02:45,667 | recon | WRN |  | 'Properties:\n' + '\n'.join(ai.pprint_setters(leadingspace=4)))
+2025-09-01 16:02:45,667 | recon | WRN |  | 
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,667 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  |  
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,668 | recon | WRN |  | ^
+2025-09-01 16:02:45,669 | recon | WRN |  | 
+2025-09-01 16:02:45,669 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/artist.py", line 1612, in pprint_setters
+
+2025-09-01 16:02:45,669 | recon | WRN |  | 
+2025-09-01 16:02:45,669 | recon | WRN |  |     
+2025-09-01 16:02:45,669 | recon | WRN |  | accepts = self.get_valid_values(prop)
+2025-09-01 16:02:45,669 | recon | WRN |  | 
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  |  
+2025-09-01 16:02:45,669 | recon | WRN |  | ^
+2025-09-01 16:02:45,669 | recon | WRN |  | ^
+2025-09-01 16:02:45,669 | recon | WRN |  | ^
+2025-09-01 16:02:45,669 | recon | WRN |  | ^
+2025-09-01 16:02:45,670 | recon | WRN |  | ^
+2025-09-01 16:02:45,670 | recon | WRN |  | ^
+2025-09-01 16:02:45,670 | recon | WRN |  | ^
+2025-09-01 16:02:45,671 | recon | WRN |  | ^
+2025-09-01 16:02:45,671 | recon | WRN |  | ^
+2025-09-01 16:02:45,672 | recon | WRN |  | ^
+2025-09-01 16:02:45,672 | recon | WRN |  | ^
+2025-09-01 16:02:45,672 | recon | WRN |  | ^
+2025-09-01 16:02:45,672 | recon | WRN |  | ^
+2025-09-01 16:02:45,672 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,674 | recon | WRN |  | ^
+2025-09-01 16:02:45,675 | recon | WRN |  | ^
+2025-09-01 16:02:45,675 | recon | WRN |  | ^
+2025-09-01 16:02:45,675 | recon | WRN |  | ^
+2025-09-01 16:02:45,675 | recon | WRN |  | ^
+2025-09-01 16:02:45,676 | recon | WRN |  | ^
+2025-09-01 16:02:45,676 | recon | WRN |  | ^
+2025-09-01 16:02:45,676 | recon | WRN |  | 
+2025-09-01 16:02:45,676 | recon | WRN |  |   File "/Users/edison/repos/maglite/mri4all/env/lib/python3.11/site-packages/matplotlib/artist.py", line 1485, in get_valid_values
+
+2025-09-01 16:02:45,677 | recon | WRN |  | 
+2025-09-01 16:02:45,677 | recon | WRN |  |     
+2025-09-01 16:02:45,677 | recon | WRN |  | match = self._get_valid_values_regex.search(docstring)
+2025-09-01 16:02:45,678 | recon | WRN |  | 
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  |  
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,678 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | ^
+2025-09-01 16:02:45,679 | recon | WRN |  | 
+2025-09-01 16:02:45,679 | recon | WRN |  | KeyboardInterrupt
+2025-09-01 16:02:45,679 | recon | WRN |  | 
+2025-09-01 16:03:41,643 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-01 16:03:41,643 | recon | INF |  | Reconstruction service started
+2025-09-01 16:03:41,643 | recon | INF |  | Preparing for reconstruction...
+2025-09-01 16:03:41,643 | recon | INF |  | Checking for existence of data folders...
+2025-09-01 16:03:41,643 | recon | INF |  | All folders exist
+2025-09-02 15:31:51,555 | recon | INF |  | Shutdown requested
+2025-09-02 15:31:51,627 | recon | INF |  | Reconstruction service terminated
+2025-09-02 15:31:51,628 | recon | INF |  | -------------
+2025-09-02 15:31:51,631 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-06 23:09:49,879 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:09:49,880 | recon | INF |  | Reconstruction service started
+2025-09-06 23:09:49,880 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:09:49,880 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:09:49,880 | recon | INF |  | All folders exist
+2025-09-06 23:11:50,217 | recon | INF |  | Shutdown requested
+2025-09-06 23:11:50,278 | recon | INF |  | Reconstruction service terminated
+2025-09-06 23:11:50,279 | recon | INF |  | -------------
+2025-09-06 23:11:50,282 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-06 23:15:27,897 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:15:27,897 | recon | INF |  | Reconstruction service started
+2025-09-06 23:15:27,897 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:15:27,897 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:15:27,897 | recon | INF |  | All folders exist
+2025-09-06 23:33:05,580 | recon | INF |  | Shutdown requested
+2025-09-06 23:33:05,634 | recon | INF |  | Reconstruction service terminated
+2025-09-06 23:33:05,635 | recon | INF |  | -------------
+2025-09-06 23:33:05,644 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-06 23:33:26,505 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:33:26,505 | recon | INF |  | Reconstruction service started
+2025-09-06 23:33:26,505 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:33:26,505 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:33:26,505 | recon | INF |  | All folders exist
+2025-09-06 23:41:11,900 | recon | INF |  | Shutdown requested
+2025-09-06 23:41:11,908 | recon | INF |  | Reconstruction service terminated
+2025-09-06 23:41:11,908 | recon | INF |  | -------------
+2025-09-06 23:41:11,909 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-06 23:41:30,338 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:41:30,338 | recon | INF |  | Reconstruction service started
+2025-09-06 23:41:30,338 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:41:30,338 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:41:30,338 | recon | INF |  | All folders exist
+2025-09-06 23:44:54,472 | recon | INF |  | Shutdown requested
+2025-09-06 23:44:54,478 | recon | INF |  | Reconstruction service terminated
+2025-09-06 23:44:54,478 | recon | INF |  | -------------
+2025-09-06 23:45:03,469 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:45:03,469 | recon | INF |  | Reconstruction service started
+2025-09-06 23:45:03,469 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:45:03,469 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:45:03,469 | recon | INF |  | All folders exist
+2025-09-06 23:50:06,983 | recon | INF |  | Shutdown requested
+2025-09-06 23:50:07,023 | recon | INF |  | Reconstruction service terminated
+2025-09-06 23:50:07,023 | recon | INF |  | -------------
+2025-09-06 23:50:07,024 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-06 23:50:23,733 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:50:23,734 | recon | INF |  | Reconstruction service started
+2025-09-06 23:50:23,734 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:50:23,734 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:50:23,734 | recon | INF |  | All folders exist
+2025-09-06 23:59:21,702 | recon | INF |  | Shutdown requested
+2025-09-06 23:59:21,733 | recon | INF |  | Reconstruction service terminated
+2025-09-06 23:59:21,734 | recon | INF |  | -------------
+2025-09-06 23:59:21,736 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-06 23:59:56,288 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-06 23:59:56,288 | recon | INF |  | Reconstruction service started
+2025-09-06 23:59:56,288 | recon | INF |  | Preparing for reconstruction...
+2025-09-06 23:59:56,288 | recon | INF |  | Checking for existence of data folders...
+2025-09-06 23:59:56,288 | recon | INF |  | All folders exist
+2025-09-07 00:06:34,732 | recon | INF |  | Shutdown requested
+2025-09-07 00:06:34,767 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:06:34,767 | recon | INF |  | -------------
+2025-09-07 00:06:34,769 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:06:45,663 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:06:45,663 | recon | INF |  | Reconstruction service started
+2025-09-07 00:06:45,663 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:06:45,663 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:06:45,664 | recon | INF |  | All folders exist
+2025-09-07 00:08:16,570 | recon | INF |  | Shutdown requested
+2025-09-07 00:08:16,638 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:08:16,638 | recon | INF |  | -------------
+2025-09-07 00:08:16,638 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:09:08,643 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:09:08,643 | recon | INF |  | Reconstruction service started
+2025-09-07 00:09:08,643 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:09:08,643 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:09:08,643 | recon | INF |  | All folders exist
+2025-09-07 00:13:50,158 | recon | INF |  | Shutdown requested
+2025-09-07 00:13:50,171 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:13:50,171 | recon | INF |  | -------------
+2025-09-07 00:13:50,174 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:14:00,691 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:14:00,691 | recon | INF |  | Reconstruction service started
+2025-09-07 00:14:00,691 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:14:00,692 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:14:00,692 | recon | INF |  | All folders exist
+2025-09-07 00:14:09,350 | recon | INF |  | Shutdown requested
+2025-09-07 00:14:09,409 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:14:09,409 | recon | INF |  | -------------
+2025-09-07 00:14:18,188 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:14:18,188 | recon | INF |  | Reconstruction service started
+2025-09-07 00:14:18,188 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:14:18,188 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:14:18,188 | recon | INF |  | All folders exist
+2025-09-07 00:21:48,795 | recon | INF |  | Shutdown requested
+2025-09-07 00:21:48,828 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:21:48,828 | recon | INF |  | -------------
+2025-09-07 00:21:48,829 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:22:02,979 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:22:02,980 | recon | INF |  | Reconstruction service started
+2025-09-07 00:22:02,980 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:22:02,980 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:22:02,980 | recon | INF |  | All folders exist
+2025-09-07 00:28:05,041 | recon | INF |  | Shutdown requested
+2025-09-07 00:28:05,048 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:28:05,048 | recon | INF |  | -------------
+2025-09-07 00:28:05,055 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:28:18,542 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:28:18,543 | recon | INF |  | Reconstruction service started
+2025-09-07 00:28:18,543 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:28:18,543 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:28:18,543 | recon | INF |  | All folders exist
+2025-09-07 00:32:30,637 | recon | INF |  | Shutdown requested
+2025-09-07 00:32:30,688 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:32:30,688 | recon | INF |  | -------------
+2025-09-07 00:32:30,688 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:32:48,995 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:32:48,995 | recon | INF |  | Reconstruction service started
+2025-09-07 00:32:48,995 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:32:48,995 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:32:48,995 | recon | INF |  | All folders exist
+2025-09-07 00:35:21,308 | recon | INF |  | Shutdown requested
+2025-09-07 00:35:21,391 | recon | INF |  | Reconstruction service terminated
+2025-09-07 00:35:21,391 | recon | INF |  | -------------
+2025-09-07 00:35:21,392 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 00:35:35,774 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 00:35:35,775 | recon | INF |  | Reconstruction service started
+2025-09-07 00:35:35,775 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 00:35:35,775 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 00:35:35,775 | recon | INF |  | All folders exist
+2025-09-07 18:11:15,604 | recon | INF |  | Shutdown requested
+2025-09-07 18:11:15,678 | recon | INF |  | Reconstruction service terminated
+2025-09-07 18:11:15,678 | recon | INF |  | -------------
+2025-09-07 18:11:15,683 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 18:11:56,462 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 18:11:56,462 | recon | INF |  | Reconstruction service started
+2025-09-07 18:11:56,462 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 18:11:56,462 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 18:11:56,462 | recon | INF |  | All folders exist
+2025-09-07 18:28:44,699 | recon | INF |  | Shutdown requested
+2025-09-07 18:28:44,743 | recon | INF |  | Reconstruction service terminated
+2025-09-07 18:28:44,744 | recon | INF |  | -------------
+2025-09-07 18:28:49,839 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 18:28:49,839 | recon | INF |  | Reconstruction service started
+2025-09-07 18:28:49,839 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 18:28:49,839 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 18:28:49,839 | recon | INF |  | All folders exist
+2025-09-07 19:09:06,763 | recon | INF |  | Shutdown requested
+2025-09-07 19:09:06,786 | recon | INF |  | Reconstruction service terminated
+2025-09-07 19:09:06,786 | recon | INF |  | -------------
+2025-09-07 19:09:11,872 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 19:09:11,872 | recon | INF |  | Reconstruction service started
+2025-09-07 19:09:11,872 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 19:09:11,873 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 19:09:11,873 | recon | INF |  | All folders exist
+2025-09-07 19:14:45,999 | recon | INF |  | Shutdown requested
+2025-09-07 19:14:46,057 | recon | INF |  | Reconstruction service terminated
+2025-09-07 19:14:46,058 | recon | INF |  | -------------
+2025-09-07 19:14:46,061 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-07 19:14:56,529 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-07 19:14:56,530 | recon | INF |  | Reconstruction service started
+2025-09-07 19:14:56,530 | recon | INF |  | Preparing for reconstruction...
+2025-09-07 19:14:56,530 | recon | INF |  | Checking for existence of data folders...
+2025-09-07 19:14:56,530 | recon | INF |  | All folders exist
+2025-09-08 21:40:11,170 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-08 21:40:11,171 | recon | INF |  | Reconstruction service started
+2025-09-08 21:40:11,171 | recon | INF |  | Preparing for reconstruction...
+2025-09-08 21:40:11,171 | recon | INF |  | Checking for existence of data folders...
+2025-09-08 21:40:11,171 | recon | INF |  | All folders exist
+2025-09-08 22:48:56,822 | recon | INF |  | Shutdown requested
+2025-09-08 22:48:56,918 | recon | INF |  | Reconstruction service terminated
+2025-09-08 22:48:56,918 | recon | INF |  | -------------
+2025-09-08 22:49:01,166 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-08 22:49:01,166 | recon | INF |  | Reconstruction service started
+2025-09-08 22:49:01,166 | recon | INF |  | Preparing for reconstruction...
+2025-09-08 22:49:01,166 | recon | INF |  | Checking for existence of data folders...
+2025-09-08 22:49:01,166 | recon | INF |  | All folders exist
+2025-09-08 22:58:51,413 | recon | INF |  | Shutdown requested
+2025-09-08 22:58:51,504 | recon | INF |  | Reconstruction service terminated
+2025-09-08 22:58:51,504 | recon | INF |  | -------------
+2025-09-08 22:58:51,505 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-08 22:59:20,531 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-08 22:59:20,532 | recon | INF |  | Reconstruction service started
+2025-09-08 22:59:20,532 | recon | INF |  | Preparing for reconstruction...
+2025-09-08 22:59:20,532 | recon | INF |  | Checking for existence of data folders...
+2025-09-08 22:59:20,532 | recon | INF |  | All folders exist
+2025-09-09 13:45:29,315 | recon | INF |  | Shutdown requested
+2025-09-09 13:45:29,340 | recon | INF |  | Reconstruction service terminated
+2025-09-09 13:45:29,340 | recon | INF |  | -------------
+2025-09-09 13:47:16,145 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-09 13:47:16,146 | recon | INF |  | Reconstruction service started
+2025-09-09 13:47:16,146 | recon | INF |  | Preparing for reconstruction...
+2025-09-09 13:47:16,146 | recon | INF |  | Checking for existence of data folders...
+2025-09-09 13:47:16,146 | recon | INF |  | All folders exist
+2025-09-09 13:47:26,265 | recon | INF |  | Shutdown requested
+2025-09-09 13:47:26,288 | recon | INF |  | Reconstruction service terminated
+2025-09-09 13:47:26,288 | recon | INF |  | -------------
+2025-09-09 13:47:26,288 | recon | INF |  | Unable to remove fifo file /tmp/mri4all/pipes/acq_pipe, but not to worry about
+2025-09-09 13:47:41,007 | recon | INF |  | -- MRI4ALL 0.0.1-alpha.1 --
+2025-09-09 13:47:41,007 | recon | INF |  | Reconstruction service started
+2025-09-09 13:47:41,007 | recon | INF |  | Preparing for reconstruction...
+2025-09-09 13:47:41,008 | recon | INF |  | Checking for existence of data folders...
+2025-09-09 13:47:41,008 | recon | INF |  | All folders exist

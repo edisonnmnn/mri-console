@@ -1,0 +1,78 @@
+{
+    "id": "063bca56-602d-11f0-a4e4-86b7b11de545",
+    "sequence": "se_1D",
+    "protocol_name": "1D Spin-Echo",
+    "scan_number": 1,
+    "system": {
+        "name": "dev-system1",
+        "model": "Zeugmatron Z1",
+        "serial_number": "000001",
+        "software_version": "0.0.1-alpha.1"
+    },
+    "patient": {
+        "first_name": "7448",
+        "last_name": "Phantom",
+        "mrn": "e3800b68",
+        "birth_date": "20231016",
+        "gender": "O",
+        "weight_kg": 20,
+        "height_cm": 100,
+        "age": 1
+    },
+    "exam": {
+        "id": "e4231df8-602b-11f0-a4e4-86b7b11de545",
+        "registration_time": "2025-07-13T13:56:47.585484",
+        "scan_counter": 1,
+        "dicom_study_uid": "1.2.826.0.1.3680043.8.498.40071809371713765751072083575346864202",
+        "patient_position": "HFS",
+        "acc": "e3802a44"
+    },
+    "parameters": {
+        "TE": 20,
+        "TR": 1000,
+        "NSA": 1,
+        "FOV": 15,
+        "Base_Resolution": 256,
+        "BW": 32000,
+        "Gradient": "x",
+        "debug_plot": true
+    },
+    "adjustment": {
+        "exam_id": "",
+        "shim": {
+            "shim_x": 0.0,
+            "shim_y": 0.0,
+            "shim_z": 0.0
+        },
+        "rf": {
+            "larmor_frequency": 0.0,
+            "rf_max_amplitude": 0.0,
+            "rf_pi2_fraction": 0.0
+        },
+        "gradients": {
+            "gx_max": 0.0,
+            "gy_max": 0.0,
+            "gz_max": 0.0
+        }
+    },
+    "processing": {
+        "trajectory": "cartesian",
+        "recon_mode": "",
+        "denoising_strength": 0,
+        "dim": null,
+        "dim_size": null,
+        "oversampling_read": null
+    },
+    "other": {},
+    "results": [],
+    "journal": {
+        "created_at": "2025-07-13T14:04:54.315869",
+        "prepared_at": "2025-07-13T14:05:33.818824",
+        "acquisition_start": "",
+        "acquisition_end": "",
+        "reconstruction_start": "",
+        "reconstruction_end": "",
+        "failed_at": "",
+        "fail_stage": "none"
+    }
+}
