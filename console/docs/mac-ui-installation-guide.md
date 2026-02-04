@@ -78,6 +78,10 @@ To start the UI service, run:
 ```
 python run_ui.py
 ```
+## Starting the MaRCoS Server on the Red Pitaya
+
+To start the server, build and run the MaRCoS server on the Red Pitaya. 
+
 
 ## Fixes/Issues:
 
@@ -87,6 +91,6 @@ python run_ui.py
 
  # TODO:
 
-- Include marcos installation guide 
+- Include marcos installation guide and link to marcos github
 - *Red Pitaya ip should be changed in config file*
  
