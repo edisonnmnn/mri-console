@@ -61,7 +61,8 @@ from pymoo.optimize import minimize
 import multiprocessing
 from pymoo.algorithms.soo.nonconvex.ga import GA
 from pymoo.optimize import minimize
-from pymoo.core.problem import StarmapParallelization
+# from pymoo.core.problem import StarmapParallelization
+# THIS MIGHT NOT EXIST
 from multiprocessing.pool import ThreadPool
 import pickle
 from pymoo.visualization.scatter import Scatter
@@ -122,7 +123,7 @@ class MultiObjectiveMixedVariableProblem(ElementwiseProblem):
     def __init__(self, **kwargs):
         
         filename1 = 'map4_pos.mat'
-        filename2 = 'map4_field.mat'
+        filename2 = 'slug_mapper_field.mat'
         #file = open(filename[:-4]+'pkl', 'rb')
         tmp = magsimulator.data_from_matlab(filename2)
         B_tmp =  tmp['field_matrix']  # main B0 field over which we are shimming 
@@ -437,9 +438,11 @@ algorithm = MixedVariableGA(pop_size=100, survival=RankAndCrowdingSurvival())
 # algorithm = NSGA2(pop_size=250,sampling=MixedVariableSampling(),                 mating=MixedVariableMating(eliminate_duplicates=MixedVariableDuplicateElimination()),                  eliminate_duplicates=MixedVariableDuplicateElimination(),)
 #algorithm = Optuna()
 
+# TEST: Originally 3000, but using 10 to test
 res = minimize(problem,
                algorithm,
-               ('n_gen', 3000),
+               # ('n_gen', 3000),
+               ('n_gen', 10),
                verbose=True)
 
 
@@ -447,8 +450,9 @@ res = minimize(problem,
 #%%
 mag_vect = [1270,0,0]
 
+# CHANGE THESE!
 filename1 = 'map4_pos.mat'
-filename2 = 'map4_field.mat'
+filename2 = 'slug_mapper_field.mat' 
         #file = open(filename[:-4]+'pkl', 'rb')
 tmp = magsimulator.data_from_matlab(filename2)
 B_tmp =  tmp['field_matrix']  # main B0 field over which we are shimming !
