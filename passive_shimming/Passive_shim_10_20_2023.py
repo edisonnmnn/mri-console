@@ -136,7 +136,7 @@ class MultiObjectiveMixedVariableProblem(ElementwiseProblem):
         self.senrsor_points = tmp['pos'] 
         
         #print(len(self.B_background))
-        #print(np.mean(self.B_background[:,0]))
+        #print(np.mean(self.B_background[:,0]))000
         self.cube_side_length = 3 # mm SAS- Length of the shim magnet side 
         # self.maxzextent = 200 # mm SAS- max length of all shim rings along the bore
         #self.rmin= 68  #baseradius-self.cube_side_length
@@ -442,7 +442,7 @@ algorithm = MixedVariableGA(pop_size=100, survival=RankAndCrowdingSurvival())
 res = minimize(problem,
                algorithm,
                # ('n_gen', 3000),
-               ('n_gen', 10),
+               ('n_gen', 3000),
                verbose=True)
 
 
@@ -479,6 +479,6 @@ magsimulator.plot_magnets3D(ledger)
 filename= 'passive_shim_eta_' + str(np.round(eta,4)) +'.xlsx'
 ledger.to_excel(filename, index=False)
 
-#%%
-# magcadexporter.export_magnet_ledger_to_cad(filename,[0.2,0.2,0.2])
+#%% magcadexporter.export_magnet_ledger_to_cad(filename,[0.2,0.2,0.2])
+magcadexporter.export_magnet_ledger_to_cad(filename, "template_3mm_magnet_v1.step")
 
