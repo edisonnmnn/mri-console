@@ -1,4 +1,5 @@
 # MRI4ALL Open-Source Tools for Calculation of the Passive Shims
+# NOTE: This branch is different from mri-passive-shimming, the other branch is used for development w/ the team
 
 Please watch the <a href="https://www.youtube.com/embed/iKs5pwwoyoQ" target="_blank">video below</a> for an introduction to the tools provided in this repository.
 
